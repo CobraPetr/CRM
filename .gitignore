@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build
+dist/
+.next/
+.turbo/
+*.tsbuildinfo
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# OS / IDE
+.DS_Store
+*.log
+.tmp/
+tmp/
+
+# Test
+coverage/
+
+# Cursor / local IDE (do not publish)
+agent-tools/
+agent-transcripts/
+mcps/
+terminals/
+canvases/
