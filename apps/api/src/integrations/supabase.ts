@@ -9,6 +9,14 @@ export const supabasePublic = createClient(env.SUPABASE_URL, env.SUPABASE_ANON_K
   auth: { persistSession: false }
 });
 
+/** User-scoped client: RLS applies using the end-user JWT. */
+export function createUserSupabase(accessToken: string) {
+  return createClient(env.SUPABASE_URL, env.SUPABASE_ANON_KEY, {
+    global: { headers: { Authorization: `Bearer ${accessToken}` } },
+    auth: { persistSession: false, autoRefreshToken: false }
+  });
+}
+
 /**
  * Verifies service role can reach Supabase Auth admin API.
  * Avoids assuming application tables like `organizations` already exist.

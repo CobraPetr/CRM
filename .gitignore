@@ -1,17 +1,19 @@
 # Dependencies
 node_modules/
 .pnpm-store/
+.pnpm-tmp/
 
 # Build
 dist/
+build/
 .next/
 .turbo/
 *.tsbuildinfo
 
-# Env
+# Env (never commit secrets; keep .env.example tracked)
 .env
-.env.local
-.env.*.local
+.env.*
+!.env.example
 
 # OS / IDE
 .DS_Store
@@ -21,6 +23,13 @@ tmp/
 
 # Test
 coverage/
+
+# Supabase CLI local state
+supabase/.branches/
+supabase/.temp/
+
+# Optional local Ruflo source (scripts/vendor-ruflo.sh)
+third-party/ruflo/
 
 # Cursor / local IDE (do not publish)
 agent-tools/

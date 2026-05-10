@@ -8,7 +8,8 @@
     "dev": "turbo run dev --parallel",
     "lint": "turbo run lint",
     "test": "turbo run test",
-    "typecheck": "turbo run typecheck"
+    "typecheck": "turbo run typecheck",
+    "verify:phase2": "corepack prepare pnpm@10.6.5 --activate && pnpm install && pnpm --filter @crm/api typecheck && pnpm --filter @crm/api test && pnpm --filter @crm/api lint && pnpm --filter @crm/worker lint"
   },
   "devDependencies": {
     "turbo": "latest",
