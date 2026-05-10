@@ -15,7 +15,9 @@ Use this after completing a phase so the next session has full context without b
 - Integrations: `docs/setup/integrations.md`
 - API: `apps/api` (Fastify, Supabase + optional OpenAI/Anthropic health)
 - Worker: `apps/worker` (BullMQ + Redis)
+- Database: `supabase/migrations/` (Phase 1 schema + RLS applied via Supabase CLI or SQL editor)
 - Master plan: `docs/execution/MASTER_EXECUTION_PLAN.md`
+- Git remote (intended): `https://github.com/CobraPetr/CRM.git`
 
 ## Environment
 
@@ -48,3 +50,4 @@ pnpm --filter @crm/worker dev   # needs REDIS_URL
 - Do not expose `SUPABASE_SERVICE_ROLE_KEY` to the browser.
 - Prefer event-sourced domain events for live UI.
 - RLS tests in CI for every new tenant table.
+- If `git` cannot create `.git` under `~/.cursor/projects/…` on the user’s machine, clone `https://github.com/CobraPetr/CRM.git` to e.g. `~/code/CRM` and open that folder in Cursor; keep `~/.cursor/mcp.json` separate (never commit PATs).

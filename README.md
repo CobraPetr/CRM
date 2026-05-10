@@ -30,7 +30,7 @@ This platform is built as:
 
 ## Implementation Status
 
-Architecture and delivery blueprint has been implemented in `docs/`.
+Architecture and delivery blueprint live in `docs/`. Phase 1 database schema is in `supabase/migrations/`. Source remote: [github.com/CobraPetr/CRM](https://github.com/CobraPetr/CRM).
 
 ## Execution order
 
